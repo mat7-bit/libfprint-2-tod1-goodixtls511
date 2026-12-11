@@ -1,0 +1,11 @@
+tod-goodixtls511/*.o
+tod-goodixtls511/*.so
+tod-goodixtls511/test_tod_load
+tod-goodixtls511/tod_device_test
+tod-goodixtls511/test_print.bin
+*.log
+acpi_tables/
+__pycache__/
+*.pyc
+firmware/
+upstream/
